@@ -1,5 +1,11 @@
 # Orwa Almasri
 
+### 📘 My book: How to Build an AI Agent with $0 Cost
+
+I started with zero budget and built my own AI agent, Layla. In this book I show the same way, step by step, in simple English: free servers, more than 20 free AI models, n8n and voice.
+
+👉 [Read the free sample or get the book](https://leanpub.com/zero-cost-ai-agent)
+
 **Creative Technology · Digital Interfaces · Virtual Reality · Web Systems**
 
 I work at the intersection of digital experiences and technical implementation. My background includes VR experience operations, website and hosting technologies, computer and network systems, and visual production. I enjoy combining clear information design with practical, interactive experiences.
