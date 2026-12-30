@@ -1,5 +1,7 @@
 # Orwa Almasri
 
+[![My book: How to Build an AI Agent with $0 Cost](assets/book-banner.png)](https://leanpub.com/zero-cost-ai-agent)
+
 ### 📘 My book: How to Build an AI Agent with $0 Cost
 
 I started with zero budget and built my own AI agent, Layla. In this book I show the same way, step by step, in simple English: free servers, more than 20 free AI models, n8n and voice.
