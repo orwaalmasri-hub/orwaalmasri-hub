@@ -2,42 +2,56 @@
 
 [![My book: How to Build an AI Agent with $0 Cost](assets/book-banner.png)](https://leanpub.com/zero-cost-ai-agent)
 
-### 📘 My book: How to Build an AI Agent with $0 Cost
+**I build AI agents that talk, remember and do real work.**
 
-I started with zero budget and built my own AI agent, Layla. In this book I show the same way, step by step, in simple English: free servers, more than 20 free AI models, n8n and voice.
+My background is IT, and AI is my passion. I started with zero budget and built my own AI agent, Layla. Today I build AI agents and automation for people worldwide.
 
-👉 [Read the free sample or get the book](https://leanpub.com/zero-cost-ai-agent)
+📍 Malaysia · 🌍 Remote work · ✉️ [Contact me](mailto:orwaalmasri@gmail.com)
 
-**Creative Technology · Digital Interfaces · Virtual Reality · Web Systems**
+## 🤖 Meet Layla, my AI agent
 
-I work at the intersection of digital experiences and technical implementation. My background includes VR experience operations, website and hosting technologies, computer and network systems, and visual production. I enjoy combining clear information design with practical, interactive experiences.
+Layla talks by voice and answers WhatsApp calls. I built her piece by piece:
 
-📍 Malaysia · 🌍 Remote collaboration · ✉️ [Contact me](mailto:orwaalmasri@gmail.com)
+| Piece | What I use | Its job |
+|---|---|---|
+| **Brain** | Google Gemini, with other models as backup | Understands and answers |
+| **Ears and mouth** | LiveKit | Live voice conversation |
+| **Hands** | n8n | Email, reminders and actions |
+| **Memory** | Supabase | Remembers people and conversations |
+| **Home** | Linux server with Docker | Keeps her awake day and night |
 
-## Selected concept — Spatial / Experience Control
+![A real part of Layla in n8n](assets/layla-workflow.png)
 
-![Spatial interface concept preview](assets/spatial-dashboard.svg)
+*A real part of Layla, in n8n. Every small box is one step. This part checks a request before anything happens.*
 
-A self-initiated, **AI-assisted interface design exercise** exploring controls for immersive environments. It demonstrates responsive layout, visual hierarchy, interaction states, scene selection, ambient-intensity controls, and accessible UI implementation. This is a concept, not a completed commercial project.
+**Three rules I gave her:**
 
-- **Explore the source:** [`index.html`](index.html)
-- **Design focus:** Spatial UX, responsive web interfaces, interaction details
-- **Built with:** HTML, CSS, JavaScript, vector illustration
-- **Controls:** Scene switching, presentation modes, ambience adjustment, motion preference
+1. Ask me before you do something important.
+2. Don't invent. If you don't know, say it.
+3. Always have a second way. When one model stops, another one answers.
 
-## Technical background
+👉 [Visit Layla's website](https://laylaworldwide.netlify.app)
 
-- **Creative technology:** Virtual reality environments and public-facing immersive systems
-- **Digital production:** Adobe Photoshop, visual layouts, web page composition
-- **Web & software:** HTML/CSS, PHP, SQL, Visual Basic, web hosting and infrastructure
-- **IT systems:** Windows, Linux, network support, and systems troubleshooting
-- **Workflow tools:** AI-assisted digital production and automation concepts
+## 📘 My book: How to Build an AI Agent with $0 Cost
 
-## More information
+I show the same way, step by step, in simple English: free servers, more than 20 free AI models, n8n and voice.
 
-- **Digital services overview:** [Layla Worldwide](https://laylaworldwide.netlify.app)
-- **Contact:** [orwaalmasri@gmail.com](mailto:orwaalmasri@gmail.com)
+👉 [Read the free sample or get the book on Leanpub](https://leanpub.com/zero-cost-ai-agent) · [Get it on Ko-fi](https://ko-fi.com/s/4293c80df1)
+
+## 🛠️ What I can help you with
+
+- **AI agents:** text and voice agents with memory and tools
+- **Automation:** n8n workflows that connect your email, data and apps
+- **AI model routing:** backup models, so your agent doesn't go silent
+- **Servers:** Linux, Docker and self-hosting
+- **Web:** HTML, CSS, PHP, SQL and hosting
+
+## 🎨 Also from me
+
+I also worked with virtual reality and visual design. This is one of my design concepts, made with AI help: a control screen for immersive spaces.
+
+[![Spatial interface concept](assets/spatial-dashboard.svg)](index.html)
 
 ---
 
-*This profile intentionally presents public-facing concepts and general technical background only. Proprietary and private project code is not published.*
+*The private code of my projects is not published here.*
